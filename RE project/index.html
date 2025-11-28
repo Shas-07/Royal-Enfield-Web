@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Enfield - Made Like a Gun</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>ROYAL ENFIELD</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#models">Models</a></li>
+                <li><a href="#accessories">Accessories</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Made Like a Gun</h1>
+            <p class="hero-subtitle">Built to Last</p>
+            <a href="#models" class="cta-button">Explore Models</a>
+        </div>
+    </section>
+
+    <!-- Models Section -->
+    <section id="models" class="models-section">
+        <div class="container">
+            <h2 class="section-title">Our Motorcycles</h2>
+            <p class="section-subtitle">Choose your perfect ride</p>
+            
+            <div class="models-grid" id="modelsGrid">
+                <!-- Models will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Model Details Modal -->
+    <div id="modelModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody">
+                <!-- Modal content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Accessories Section -->
+    <section id="accessories" class="accessories-section">
+        <div class="container">
+            <h2 class="section-title">Accessories & Gear</h2>
+            <p class="section-subtitle">Complete your riding experience</p>
+            
+            <div class="accessories-categories">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="riding-gear">Riding Gear</button>
+                <button class="category-btn" data-category="luggage">Luggage</button>
+                <button class="category-btn" data-category="parts">Parts & Accessories</button>
+                <button class="category-btn" data-category="apparel">Apparel</button>
+            </div>
+            
+            <div class="accessories-grid" id="accessoriesGrid">
+                <!-- Accessories will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Royal Enfield</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Royal Enfield is an Indian multinational motorcycle manufacturing company headquartered in Chennai, Tamil Nadu, India. The company is the oldest global motorcycle brand in continuous production, manufactured in factories in Chennai in India.</p>
+                    <p>Since 1901, Royal Enfield has been creating motorcycles that have captured the imagination of generations of riders. With a legacy spanning over 120 years, we continue to build motorcycles that are simple, honest, and authentic.</p>
+                    <p>Our motorcycles are designed for those who seek adventure, value craftsmanship, and appreciate the timeless appeal of classic design combined with modern engineering.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><strong>Customer Care:</strong> 1800-210-0000</p>
+                    <p><strong>Email:</strong> customer.care@royalenfield.com</p>
+                    <p><strong>Address:</strong> Royal Enfield, 9/10, Pattullos Road, Chennai - 600 002, Tamil Nadu, India</p>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="tel" placeholder="Your Phone" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Royal Enfield</h3>
+                    <p>Made Like a Gun. Built to Last.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#models">Models</a></li>
+                        <li><a href="#accessories">Accessories</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Royal Enfield. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
